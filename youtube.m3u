@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="1 - Controle",TESTE Controle (Apple HLS - deve funcionar)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="2 - YouTube ao vivo",Lofi Girl AO VIVO (link watch)
+https://www.youtube.com/watch?v=jfKfPfyJRdk
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="2 - YouTube ao vivo",Lofi Girl AO VIVO (link youtu.be)
+https://youtu.be/jfKfPfyJRdk
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="3 - YouTube video",Big Buck Bunny (link watch)
+https://www.youtube.com/watch?v=aqz-KE-bpKQ
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="3 - YouTube video",Big Buck Bunny (link youtu.be)
+https://youtu.be/aqz-KE-bpKQ
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="3 - YouTube video",Big Buck Bunny (link embed)
+https://www.youtube.com/embed/aqz-KE-bpKQ
+#EXTINF:-1 tvg-logo="https://rogerpiazza.github.io/tcross/icons/icon-192.png" group-title="4 - Pagina",TCrossBox (pagina web)
+https://rogerpiazza.github.io/tcross/
