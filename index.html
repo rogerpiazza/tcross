@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0b0f1a">
+<meta name="apple-mobile-web-app-title" content="TCross Box">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
 <title>TCross Box</title>
 <style>
 :root{--bg:#0b0f1a;--card:#161c2e;--card2:#1f2740;--fg:#f2f5ff;--mut:#8b95b5;--acc:#ff3b3b;--ok:#2ecc71}
@@ -192,6 +197,7 @@ function renderList(id,k){const box=$('#'+id);box.innerHTML='';const l=store.get
 
 // ajustes
 $('#saveKey').onclick=()=>{store.set('key',$('#key').value.trim());alert('Salvo.')};
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body>
 </html>
